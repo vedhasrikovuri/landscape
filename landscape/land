@@ -1,0 +1,35 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MyWebsite</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to My Landing Page</h2>
+    <p>Creative and clean design for beginners</p>
+    <button>Get Started</button>
+  </section>
+
+  <section class="features">
+    <div class="feature-box">Easy to Use</div>
+    <div class="feature-box">Responsive</div>
+    <div class="feature-box">Modern Design</div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MyWebsite | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
